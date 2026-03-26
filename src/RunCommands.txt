@@ -1,0 +1,5 @@
+For Black background:
+python main.py --mode infer --input input/MyImg.jpg --output output/result.png --bg black
+
+For White background:
+python main.py --mode infer --input input/MyImg.jpg --output output/result.png --bg white
