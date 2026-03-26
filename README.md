@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # README.md
 
 A project generated with StructEasy.
@@ -33,3 +34,6 @@ This project was generated using StructEasy. The file structure has been automat
 
 ## License
 ISC
+=======
+# VITyarthi-Project-Computer-Vision
+>>>>>>> origin/main
